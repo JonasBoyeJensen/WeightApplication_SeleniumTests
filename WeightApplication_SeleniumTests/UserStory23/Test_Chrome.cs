@@ -10,7 +10,7 @@ public class LoginButtonTests
     private IWebDriver driver = null!;
     private WebDriverWait wait = null!;
 
-    private const string AppUrl = "http://localhost:5500/index.html";
+    private const string AppUrl = "http://127.0.0.1:5500/";
     private const string TestEmail = "test@example.com";
     private const string TestPassword = "testpassword";
 
@@ -36,8 +36,9 @@ public class LoginButtonTests
         driver.Dispose();
     }
 
+
     [TestMethod]
-    public void Login()
+    public void LoginAndFindLogoutButton()
     {
         // Act
         driver.FindElement(By.Id("open-login-button")).Click();
@@ -47,6 +48,7 @@ public class LoginButtonTests
 
         driver.FindElement(By.Id("login-password"))
             .SendKeys("23");
+        Thread.Sleep(2000); // Wait for the input to be processed
         driver.FindElement(By.Id("login-submit")).Click();
         Thread.Sleep(2000); // Wait for the login process to complete
 
