@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.CompilerServices;
 using System.Text;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 
 namespace SeleniumTest.Userstory24;
@@ -58,4 +59,5 @@ public class US24_Test_Chrome
         IList<IWebElement> results = driver.FindElements(By.Id("picked-ingredient"));
         Assert.IsTrue(results.Count > 0);
     }
+
 }

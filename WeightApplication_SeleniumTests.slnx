@@ -1,3 +1,4 @@
 <Solution>
+  <Folder Name="/NewFolder1/" />
   <Project Path="WeightApplication_SeleniumTests/WeightApplication_SeleniumTests.csproj" />
 </Solution>
